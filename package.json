@@ -1,0 +1,14 @@
+{
+  "name": "web3",
+  "version": "1.0.0",
+  "description": "Solana Web3 practice project",
+  "type": "module",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0"
+  }
+}
